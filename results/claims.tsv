@@ -1,0 +1,138 @@
+id	claim	kind	source	match	how
+sub_det	37 of 195	derived	-	-	results/eval/summary.md MOT20-05 row: detection 37.1, annotated 194.9, rounded
+time	3 hours	estimate	-	-	my own run through the steps on 2026-12-10, mostly downloads; not timed
+panel1	1 Frame	config	scripts/hero_pipeline.py	number_tag(dr, 1, "Frame")	panel number, not a measurement
+panel3	3 People	config	scripts/hero_pipeline.py	number_tag(dr, 3, "People per zone")	panel number, not a measurement
+c05_det	34 people	measured	results/eval/MOT20-05_yolox.csv	1601,207,169,34	frame 1601, YOLOX count; run_eval.sh
+c05_gt	207 people	measured	results/eval/MOT20-05_density.csv	1601,207	frame 1601, annotated people
+c05_dm	197 people	measured	results/eval/MOT20-05_density.csv	196.81	frame 1601, density count
+c05_ratio	34 of the 207	derived	-	-	rows c05_det and c05_gt
+c03_det	38 people	measured	results/eval/MOT20-03_yolox.csv	2001,171,149,38	frame 2001, YOLOX count
+c03_dm	153 people	measured	results/eval/MOT20-03_density.csv	152.72	frame 2001, density count
+c03_gt	171 people	measured	results/eval/MOT20-03_density.csv	2001,171	frame 2001, annotated people
+c03_box	38 boxes	measured	results/eval/MOT20-03_yolox.csv	2001,171,149,38	frame 2001, YOLOX boxes
+cell	8 pixels	derived	-	-	960 / 120 and 544 / 68: the map is 120 x 68 for a 960 x 544 input (results/aihub/w8a8_qio_io.json shapes)
+clear	85 %	config	scripts/zones.py	clear_ratio: float = 0.85	the rule's clear threshold
+ckpt_mb	86 MB	external	https://github.com/cvlab-stonybrook/DM-Count	-	size of pretrained_models/model_qnrf.pth in the clone
+mot20_gb	5 GB	external	https://motchallenge.net/data/MOT20/	-	MOT20 download page
+calib_rng	40 JPEG frames	estimate	-	-	advice: 20 to 40 calibration frames; I used 33
+calib3	3 frames	config	test-data/SOURCES.md	3, 9 and 15 s each	3 frames from each of three stock clips
+inscale	1/255	derived	-	-	results/aihub/w8a8_qio_io.json input scale 0.0039212, 1/scale = 255.023
+farm_f	28 of 28	measured	results/aihub/compile_qnrf_960x544_float_nchw.log	"layers_per_unit": {"NPU": 28}	every layer on the NPU (28 layers)
+farm_q	30 of 30	measured	results/aihub/compile_qnrf_960x544_w8a8_nchw.log	"layers_per_unit": {"NPU": 30}	every layer on the NPU (30 layers)
+farm_qms	11.2 ms	measured	results/aihub/compile_qnrf_960x544_w8a8_nchw.log	"farm_ms": 11.215	AI Hub farm profile
+farm_fms	85.8 ms	measured	results/aihub/compile_qnrf_960x544_float_nchw.log	"farm_ms": 85.814	AI Hub farm profile
+npu_n	50 MOT20 frames	measured	results/npu_vs_ref/w8a8_qio_maccpu.json	"frames": 50	npu_vs_ref.py prepare picks 50 frames
+mac_corr	0.993	measured	results/npu_vs_ref/w8a8_qio_maccpu.json	"min_corr": 0.9934	npu_vs_ref.py run on the Mac CPU
+passcorr	0.95	config	scripts/npu_vs_ref.py	s["min_corr"] > 0.95	pass mark
+mean_q	0.58 %	measured	results/npu_vs_ref/w8a8_qio_maccpu.json	"mean_abs_err_pct": 0.58	Mac CPU; the board's w8a8 JSONs give the same
+mac_max	2.39 %	measured	results/npu_vs_ref/w8a8_qio_maccpu.json	"max_abs_err_pct": 2.39	Mac CPU
+pass5	5 %	config	scripts/npu_vs_ref.py	s["max_abs_err_pct"] <= 5	pass mark
+img_gb	3.99 GB	measured	results/board_facts/board_facts.log	size=3.99GB	docker images on the board, 2026-12-10 (copied from another project's run on the same board)
+cpu8	8 CPU threads	config	scripts/board_run.sh	--threads 8	the CPU baseline
+warm	5 warm-up runs	config	scripts/bench.py	default=5	warm-up runs before timing
+npu_corr	0.991	measured	results/npu_vs_ref/w8a8_htp.json	"min_corr": 0.9913	board NPU, board_run.sh
+npu_f	0.03 %	measured	results/npu_vs_ref/float_htp.json	"mean_abs_err_pct": 0.03	board NPU
+npu_qmax	3.09 %	measured	results/npu_vs_ref/w8a8_htp.json	"max_abs_err_pct": 3.09	board NPU
+clip40	40 s	config	configs/mot20-02.yaml	40 s (frame 1001)	the scene clip starts at frame 1001 = 40 s at 25 FPS
+app_high	27.1 s	measured	results/board-app/mot20-02/events.jsonl	"t": 27.12	board app, high_start
+clip71	71 s	derived	-	-	1782 frames (results/board-app/mot20-02/run.json) / 25 FPS = 71.3 s
+app_fps	6.95 FPS	measured	results/board-app/schedutil/mot20-02/run.json	"fps": 6.95	board app with the current overlay, governor schedutil, 2026-12-24
+app_fps2	46.9 FPS	measured	results/board-app/schedutil/novideo_stdout.log	"fps": 46.9	board app, --no-video, governor schedutil, 2026-12-24
+app_surge	20.4 s	measured	results/board-app/mot20-02/events.jsonl	"t": 20.44	board app, surge_start
+app_end	57.8 s	measured	results/board-app/mot20-02/events.jsonl	"t": 57.8	board app, high_end
+app_lag	0.4 s	derived	-	-	board 20.44 / 27.12 / 57.8 s against the timeline's 20.6 / 26.8 / 58.0 s (results/timeline/mot20-02_alerts.json): largest gap 0.32 s
+cam10	10 s	config	scripts/zones.py	window_s: float = 10	(also the README's 10 to 20 s span, from the camera CSV)
+cam213	213 px	measured	results/camera_motion/mot20-02_full.csv	2.00,11.2,213.2	largest offset, at 2 s
+cam20pct	20 %	derived	-	-	213 px / 1080 px frame height = 19.7 %
+cam20s	20 s	measured	results/camera_motion/mot20-02_full.csv	20.00,-21.2,68.9	the 10 to 20 s span
+cam45	45 px	derived	-	-	results/camera_motion/mot20-02_full.csv dy 34.0 at 32 s to -7.4 at 38 s and -15.3 at 40 s: a slide of about 45 px
+cam38	38 s	measured	results/camera_motion/mot20-02_full.csv	38.00,-29.9,-7.4	the slide ends near 38 s
+cam50	50 px	derived	-	-	results/camera_motion/mot20-02_from40s.csv: largest hypot(dx, dy) after 40 s against the 40 s view is 50.4 px (71 s)
+old29	29 s	measured	results/timeline/mot20-02-first-zones-full_alerts.json	"t": 28.6	the first zones' second density surge_start, rounded
+kiosk_new	0.6	measured	results/timeline/mot20-02_zone_errors.json	"bias": 0.6	kiosk bias, current zones
+kiosk_old	3.9 people	measured	results/timeline/mot20-02-first-zones_zone_errors.json	"bias": 3.9	kiosk bias, first zones, same 71 s
+heat012	0.12	config	configs/mot20-02.yaml	heat_max: 0.12	overlay scale
+heat07	0.7	measured	results/stills/crossing.json	"heat_max": 0.7	crossing still
+conf	0.30	config	scripts/detect_counts.py	0.30	YOLOX confidence threshold
+cap	50 boxes	measured	results/board_facts/board_facts.log	Range: 0 - 50	qtimlpostprocess results property, gst-inspect on the board
+eval_n	395 frames	measured	results/eval/summary.json	"frames": 395	summarize_eval.py
+capped	54 of the 395	derived	-	-	results/eval/summary.json all: frames_at_cap 54, frames 395
+det50	50 people	measured	results/eval/MOT20-03_yolox.csv	50,56,37.7	detection's count tops out at the 50-box cap (frame 1826)
+det49	49.2 people	measured	results/eval/summary.json	"uncapped_mean": 49.2	MOT20-03 uncapped mean
+b1d	14 %	measured	results/eval/summary.json	"density_mape_pct": 14	bin 0 to 49 people; summarize_eval.py
+b1y	51 %	measured	results/eval/summary.json	"detection_mape_pct": 51	bin 0 to 49 people; summarize_eval.py
+b2d	7 %	measured	results/eval/summary.json	"density_mape_pct": 7	bin 50 to 99 people; summarize_eval.py
+b2y	61 %	measured	results/eval/summary.json	"detection_mape_pct": 61	bin 50 to 99 people; summarize_eval.py
+b3d	12 %	measured	results/eval/summary.json	"density_mape_pct": 12	bin 100 to 149 people; summarize_eval.py
+b3y	59 %	measured	results/eval/summary.json	"detection_mape_pct": 59	bin 100 to 149 people; summarize_eval.py
+b4d	8 %	measured	results/eval/summary.json	"density_mape_pct": 8	bin 150 to 199 people; summarize_eval.py
+b4y	78 %	measured	results/eval/summary.json	"detection_mape_pct": 78	bin 150 to 199 people; summarize_eval.py
+b5d	6 %	measured	results/eval/summary.json	"density_mape_pct": 6	bin 200 or more people; summarize_eval.py
+b5y	83 %	measured	results/eval/summary.json	"detection_mape_pct": 83	bin 200 or more people; summarize_eval.py
+vis	115.5 people	measured	results/eval/run_eval.log	vis25 115.5	MOT20-03 people at least 25 % visible
+tl_high	27 seconds	measured	results/timeline/mot20-02_alerts.json	"t": 26.8	density high_start
+tl_under	8 people	derived	-	-	results/timeline/mot20-02.csv: labels peak 86.5, density peak 78.4 (smoothed)
+tl_surge	21 seconds	measured	results/timeline/mot20-02_alerts.json	"t": 20.6	density surge_start
+tl_end	58 seconds	measured	results/timeline/mot20-02_alerts.json	"t": 58.0	density high_end
+tl_t_high	24.8 s	measured	results/timeline/mot20-02_alerts.json	"t": 24.8	labels high_start
+tl_d_high	26.8 s	measured	results/timeline/mot20-02_alerts.json	"t": 26.8	density high_start
+tl_t_surge	17.4 s	measured	results/timeline/mot20-02_alerts.json	"t": 17.4	labels surge_start
+tl_t_end	56.0 s	measured	results/timeline/mot20-02_alerts.json	"t": 56.0	labels high_end
+tl_d_surge	20.6 s	measured	results/timeline/mot20-02_alerts.json	"t": 20.6	density surge_start
+tl_lag	2.0 s	derived	-	-	26.8 - 24.8 and 58.0 - 56.0 (rows tl_d_high, tl_t_high, tl_end, tl_t_end)
+tl22	22 s	measured	results/timeline/mot20-02.csv	22.0,58,55.7	labels 55.7, density 51.8 at 22 s
+walk_mae	4.9 people	measured	results/timeline/mot20-02_zone_errors.json	"mae": 4.9	walkway density MAE
+npu_fmax	0.12 %	measured	results/npu_vs_ref/float_htp.json	"max_abs_err_pct": 0.12	board NPU, float
+b_f	143.9 ms	measured	results/bench_log.csv	143.87	float, NPU default
+b_q	21.3 ms	measured	results/bench_log.csv	21.34	w8a8, NPU default
+b_qio	20.0 ms	derived	-	-	results/bench_log.csv mean_ms 19.95 for w8a8_qio, NPU default, rounded half up
+b_f1	102.4 ms	measured	results/bench_log.csv	102.42	float, perf mode 1
+b_q1	15.5 ms	measured	results/bench_log.csv	15.52	w8a8, perf mode 1
+b_qio1	14.6 ms	measured	results/bench_log.csv	14.60	w8a8 qio, perf mode 1
+b_fc	2,264 ms	measured	results/bench_log.csv	2263.66	float, CPU 8 threads
+b_qc	482 ms	measured	results/bench_log.csv	482.39	w8a8, CPU 8 threads
+prep1	1.5 s	derived	-	-	results/bench/float_htp_perf-1.log prep_ms=1478, the shortest graph preparation
+runs	50 runs	config	scripts/bench.py	default=50	timed runs
+x_fq	6.7 times	derived	-	-	143.87 / 21.34 = 6.74 (results/bench_log.csv)
+x_cq	23 times	derived	-	-	482.39 / 21.34 = 22.6 (results/bench_log.csv)
+x_cq1	31 times	derived	-	-	482.39 / 15.52 = 31.1 (results/bench_log.csv)
+prep2	1.6 s	derived	-	-	results/bench/w8a8_qio_htp_perf-1.log prep_ms=1643, the longest graph preparation
+pl_det	10 people	measured	results/stills/plaza.json	"yolox": 10	plaza still
+pl_dm	203 people	measured	results/stills/plaza.json	"density": 203.4	plaza still
+cr_det	0 people	measured	results/stills/crossing.json	"yolox": 0	crossing still
+cr_dm	659 people	measured	results/stills/crossing.json	"density": 659.1	crossing still
+pf_det	12 people	measured	results/stills/platform.json	"yolox": 12	platform still
+pf_dm	31 people	derived	-	-	results/stills/platform.json "density": 30.5, drawn as 31 on the image (Python's f-string rounds 30.5 half away from zero after float error)
+gif_start	64 people	measured	results/hero/panels.csv	150,1601,24.00,64	first GIF frame (MP4 from 6 s = frame_png 150): smoothed total
+strip_tot	85 people	measured	results/hero/panels.csv	449,1900,35.96,85	the strip is frame_png 449 (results/hero/strip.txt)
+strip_t	36 seconds	measured	results/hero/panels.csv	449,1900,35.96	the strip's chart runs to clip time 35.96 s
+webcam_fps	14.5 FPS	measured	results/board-webcam/run/run.json	"fps": 14.53	MX Brio 1280x720 with the overlay
+webcam_mode	30 FPS	config	scripts/crowd_app.py	framerate=30/1	the mode the app asks v4l2src for
+race03_cap	297 frames	measured	results/media/race-mot20-03.json	"detection_at_cap": 297	stadium exit, every 4th frame
+race03_n	602 frames	measured	results/media/race-mot20-03.json	"n": 602	frames in the stadium clip
+race03_mae	16.5 people	measured	results/media/race-mot20-03.json	"density_mae": 16.5	density error, stadium clip
+head_sum	1.13 people	measured	results/media/explain-density.json	"head_sum": 1.13	one head's 5x5 cells
+race03_len	96 s	derived	-	-	MOT20-03 is 2405 frames at 25 FPS (results/media/race-mot20-03.json frames 1 to 2405)
+kit_mae_det	86.4 people	derived	-	-	results/eval/summary.md, All row: detection error 86.4 (people a frame), as in the README's Results table
+kit_mae_den	9.6 people	derived	-	-	results/eval/summary.md, All row: density error 9.6 (people a frame), as in the README's Results table
+kit_cap	297 of 602	derived	-	-	results/media/race-mot20-03.json: detection_at_cap 297, n 602 (rows race03_cap, race03_n)
+cam90	90 px	derived	-	-	results/camera_motion/mot20-02_full.csv, t 10 to 20: hypot(dx_px, dy_px) from 71.9 (11 s) to 89.6 (17 s)
+web_nv	23.3 s	measured	results/board-webcam/novideo_stdout.log	23.29	600 frames, --no-video, wall time including start-up
+calib33	33 frames	measured	results/aihub/compile_qnrf_960x544_w8a8.log	with 33 frames	the shared quantize job j57m97wv5
+web_nf	600 frames	measured	results/board-webcam/novideo_stdout.log	"frames": 600	webcam run without drawing, 20 s of camera time
+cam72	72 px	derived	-	-	results/camera_motion/mot20-02_full.csv, t 10 to 20: smallest hypot(dx_px, dy_px), 71.9 at 11 s, rounded
+calib24	24 MOT16 frames	derived	-	-	4 frames x 6 MOT16 sequences in the README snippet; run on 2026-12-11, same 24 files as the original calib/ (the README snippet run on 2026-12-11 (results/aihub/README.md); listed in test-data/SOURCES.md
+app_fps_p	7.01 FPS	measured	results/board-app/pinned/mot20-02/run.json	"fps": 7.01	board app with the current overlay, governor pinned (scripts/pinned_run.sh, 2026-12-24)
+app_fps2_p	47.8 FPS	measured	results/board-app/pinned/novideo_stdout.log	"fps": 47.75	board app --no-video, governor pinned, rounded, 2026-12-24
+tl_amber	17 s	measured	results/timeline/mot20-02.csv	16.6,49,45.1,rising,47.537201178307626,41.3,rising	density rule turns rising (amber) at 16.6 s, smoothed count 41.3 (hero.gif, pipeline-strip alt text)
+tl_amber_n	41 people	measured	results/timeline/mot20-02.csv	16.6,49,45.1,rising,47.537201178307626,41.3	density smoothed count when the rule turns rising, rounded
+hold3	3 s	config	configs/mot20-02.yaml	hold_s: 3	the walkway rule: over the limit for 3 s raises the alert (the diagram's rule line)
+rise15	15 people	config	configs/mot20-02.yaml	rise: 15	the walkway rule: 15 more people within window_s raises the alert
+end_det	47 of 130	derived	-	-	results/eval/summary.md MOT20-03 row: detection 46.8, annotated 130.4, rounded (launch kit)
+end_box	47 boxes	derived	-	-	results/eval/summary.md MOT20-03 row: detection 46.8, rounded
+end_ann	130 people	derived	-	-	results/eval/summary.md MOT20-03 row: annotated 130.4, rounded
+vis_den	19.5 people	measured	results/eval/summary.json	"density_mae_visible": 19.5	against people at least 25 % visible, 395 frames; detection is 63.2 in the same file
+sag	185 annotated people	derived	-	-	read off images/counts-vs-truth.png and results/eval/MOT20-03_density.csv (worst frame: 130.3 counted, 185 annotated)
+rebuild_m	0.59 %	measured	results/npu_vs_ref/w8a8_qio_maccpu_rebuild.json	"mean_abs_err_pct": 0.59	same check on a fresh build, Python 3.12 and requirements.txt, 2026-12-24
+rebuild_x	2.89 %	measured	results/npu_vs_ref/w8a8_qio_maccpu_rebuild.json	"max_abs_err_pct": 2.89	as rebuild_m

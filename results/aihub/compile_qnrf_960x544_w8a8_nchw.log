@@ -1,0 +1,788 @@
+[1] compile -> ONNX
+[31m
+===WARNING===
+
+Submitting a compile job with a Torchscript model is deprecated and will be removed in a future release. Please use torch.export.export instead of torch.jit.trace (see https://docs.pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.export).
+
+===WARNING===
+[0m
+
+Scheduled compile job (jgk189enp) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jgk189enp/
+
+[2] quantize -> w8a8 with 33 frames
+Waiting for compile job (jgk189enp) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ✅ SUCCESS                          
+
+Scheduled quantize job (jprrwn67p) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jprrwn67p/
+
+Waiting for quantize job (jprrwn67p) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ✅ SUCCESS                          
+[3] compile -> TFLite
+Scheduled compile job (jp0w6v4n5) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jp0w6v4n5/
+
+Waiting for compile job (jp0w6v4n5) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ⏳ CREATED               ░░ 0/2    
+    ⏳ CREATED               ░░ 0/2 .  
+    ⏳ CREATED               ░░ 0/2 .. 
+    ⏳ CREATED               ░░ 0/2 ...
+    ✅ SUCCESS                          
+
+Downloaded model to models/dmcount_qnrf_960x544_w8a8.tflite
+    models/dmcount_qnrf_960x544_w8a8.tflite (21.7 MB)
+[4] farm profile (relative only, not board latency)
+Scheduled profile job (jgk189vnp) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jgk189vnp/
+
+Waiting for profile job (jgk189vnp) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ CREATED               ░░░ 0/3    
+    ⏳ CREATED               ░░░ 0/3 .  
+    ⏳ CREATED               ░░░ 0/3 .. 
+    ⏳ CREATED               ░░░ 0/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .. 
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 ...
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3    
+    ⏳ MEASURING_PERFORMANCE ██░ 2/3 .  
+    ✅ SUCCESS                          
+    {"farm_ms": 11.215, "peak_mem_mb": 37.888, "layers_per_unit": {"NPU": 30}}
+    jobs in models/dmcount_qnrf_960x544_w8a8.jobs.json

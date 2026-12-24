@@ -1,0 +1,11 @@
+{
+  "model": "dmcount_qnrf_960x544_w8a8_qio.tflite",
+  "backend": "htp",
+  "frames": 50,
+  "mean_abs_err_pct": 0.58,
+  "max_abs_err_pct": 3.09,
+  "mean_bias_pct": -0.21,
+  "min_corr": 0.9913,
+  "mean_corr": 0.9977,
+  "pass": true
+}

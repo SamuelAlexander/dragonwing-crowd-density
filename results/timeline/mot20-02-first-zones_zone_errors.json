@@ -1,0 +1,24 @@
+{
+ "walkway": {
+  "density": {
+   "mae": 4.8,
+   "bias": -3.3
+  },
+  "detection": {
+   "mae": 33.3,
+   "bias": -33.3
+  },
+  "samples": 357
+ },
+ "kiosks": {
+  "density": {
+   "mae": 4.0,
+   "bias": 3.9
+  },
+  "detection": {
+   "mae": 4.2,
+   "bias": -4.2
+  },
+  "samples": 357
+ }
+}

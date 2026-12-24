@@ -1,0 +1,2 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+date=2026-12-10T06:05:52+00:00 label= model=dmcount_qnrf_960x544_w8a8.tflite backend=cpu perf_mode= threads=8 governor=performance runs=50 mean_ms=482.39 p50_ms=477.11 p90_ms=510.32 fps=2.1 prep_ms=659

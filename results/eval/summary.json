@@ -1,0 +1,126 @@
+{
+ "sequences": {
+  "MOT17-04": {
+   "frames": 35,
+   "annotated": 45.1,
+   "density": 36.1,
+   "density_mae": 9.0,
+   "detection": 20.7,
+   "detection_mae": 24.4
+  },
+  "MOT20-01": {
+   "frames": 18,
+   "annotated": 46.1,
+   "density": 52.1,
+   "density_mae": 5.9,
+   "detection": 19.8,
+   "detection_mae": 26.3
+  },
+  "MOT20-02": {
+   "frames": 112,
+   "annotated": 55.4,
+   "density": 57.0,
+   "density_mae": 4.1,
+   "detection": 22.2,
+   "detection_mae": 33.2
+  },
+  "MOT20-03": {
+   "frames": 97,
+   "annotated": 130.4,
+   "density": 113.8,
+   "density_mae": 16.9,
+   "detection": 46.8,
+   "detection_mae": 83.6
+  },
+  "MOT20-05": {
+   "frames": 133,
+   "annotated": 194.9,
+   "density": 188.3,
+   "density_mae": 9.4,
+   "detection": 37.1,
+   "detection_mae": 157.8
+  }
+ },
+ "bins": [
+  {
+   "bin": "0 to 49",
+   "frames": 106,
+   "density_mae": 5.9,
+   "density_mape_pct": 14,
+   "detection_mae": 22.2,
+   "detection_mape_pct": 51
+  },
+  {
+   "bin": "50 to 99",
+   "frames": 83,
+   "density_mae": 4.9,
+   "density_mape_pct": 7,
+   "detection_mae": 45.3,
+   "detection_mape_pct": 61
+  },
+  {
+   "bin": "100 to 149",
+   "frames": 38,
+   "density_mae": 14.3,
+   "density_mape_pct": 12,
+   "detection_mae": 70.2,
+   "detection_mape_pct": 59
+  },
+  {
+   "bin": "150 to 199",
+   "frames": 128,
+   "density_mae": 13.6,
+   "density_mape_pct": 8,
+   "detection_mae": 144.4,
+   "detection_mape_pct": 78
+  },
+  {
+   "bin": "200 or more",
+   "frames": 40,
+   "density_mae": 11.6,
+   "density_mape_pct": 6,
+   "detection_mae": 171.8,
+   "detection_mape_pct": 83
+  }
+ ],
+ "cap": {
+  "MOT17-04": {
+   "frames_at_cap": 0,
+   "frames": 35,
+   "capped_mean": 20.7,
+   "uncapped_mean": 20.7
+  },
+  "MOT20-01": {
+   "frames_at_cap": 0,
+   "frames": 18,
+   "capped_mean": 19.8,
+   "uncapped_mean": 19.8
+  },
+  "MOT20-02": {
+   "frames_at_cap": 0,
+   "frames": 112,
+   "capped_mean": 22.2,
+   "uncapped_mean": 22.2
+  },
+  "MOT20-03": {
+   "frames_at_cap": 50,
+   "frames": 97,
+   "capped_mean": 46.8,
+   "uncapped_mean": 49.2
+  },
+  "MOT20-05": {
+   "frames_at_cap": 4,
+   "frames": 133,
+   "capped_mean": 37.1,
+   "uncapped_mean": 37.2
+  }
+ },
+ "all": {
+  "frames": 395,
+  "frames_at_cap": 54,
+  "density_mae": 9.6,
+  "detection_mae": 86.4,
+  "density_mae_visible": 19.5,
+  "detection_mae_visible": 63.2
+ }
+}

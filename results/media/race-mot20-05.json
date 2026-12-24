@@ -1,0 +1,18 @@
+{
+  "seq": "MOT20-05",
+  "frames": [
+    1601,
+    1849
+  ],
+  "step": 2,
+  "speed": 1,
+  "annotated": [
+    203,
+    220
+  ],
+  "density_mae": 7.79,
+  "detection_mae": 175.2,
+  "detection_at_cap": 3,
+  "n": 125,
+  "command": "race --name MOT20-05-1601 --seq MOT20-05 --title Square at night --speed 1 --out media/race-mot20-05.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

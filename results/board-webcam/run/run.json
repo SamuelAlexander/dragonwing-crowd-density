@@ -1,0 +1,11 @@
+{
+  "frames": 901,
+  "wall_s": 62.0,
+  "fps": 14.53,
+  "backend": "imsdk",
+  "model": "dmcount_qnrf_960x544_w8a8_qio.tflite",
+  "every": 1,
+  "video": true,
+  "frame": "1280x720",
+  "governor": "schedutil"
+}

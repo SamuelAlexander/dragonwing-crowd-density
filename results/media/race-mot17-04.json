@@ -1,0 +1,18 @@
+{
+  "seq": "MOT17-04",
+  "frames": [
+    1,
+    1048
+  ],
+  "step": 3,
+  "speed": 2,
+  "annotated": [
+    40,
+    52
+  ],
+  "density_mae": 9.27,
+  "detection_mae": 24.47,
+  "detection_at_cap": 0,
+  "n": 350,
+  "command": "race --name MOT17-04-every3 --seq MOT17-04 --title Street at night --speed 2 --heat-max 0.12 --out media/race-mot17-04.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

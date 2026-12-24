@@ -1,0 +1,46 @@
+frame 1451 t=18.0 walkway {'count': np.float64(44.7), 'state': 'rising', 'rise': np.float64(11.7)}
+frame 1551 t=22.0 walkway {'count': np.float64(51.3), 'state': 'surge', 'rise': np.float64(17.2)}
+frame 1651 t=26.0 walkway {'count': np.float64(56.9), 'state': 'surge', 'rise': np.float64(17.7)}
+frame 1751 t=30.0 walkway {'count': np.float64(65.7), 'state': 'high', 'rise': np.float64(19.6)}
+frame 1851 t=34.0 walkway {'count': np.float64(66.4), 'state': 'high', 'rise': np.float64(10.9)}
+frame 1951 t=38.0 walkway {'count': np.float64(71.3), 'state': 'high', 'rise': np.float64(11.7)}
+results/hero-pipeline.mp4 600 frames in
+~/Projects/dragonwing-crowd-density/media/hero-pipeline-16x9.mp4 600 frames in
+~/Projects/dragonwing-crowd-density/media/hero-pipeline-4x5.mp4 650 frames in
+~/Projects/dragonwing-crowd-density/media/hero-pipeline-9x16.mp4 650 frames in
+results/hero-pipeline.mp4 ~/Projects/dragonwing-crowd-density/media/hero-pipeline-16x9.mp4 ~/Projects/dragonwing-crowd-density/media/hero-pipeline-4x5.mp4 ~/Projects/dragonwing-crowd-density/media/hero-pipeline-9x16.mp4 ~/Projects/dragonwing-crowd-density/images/pipeline-strip.jpg
+media/race-mot20-03.mp4 652 frames in
+media/race-mot20-03-4x3.mp4 652 frames in
+media/race-mot20-03-4x5.mp4 702 frames in
+media/race-mot20-03-9x16.mp4 702 frames in
+{'seq': 'MOT20-03', 'frames': [1, 2405], 'step': 4, 'speed': 4, 'annotated': [78, 199], 'density_mae': 16.5, 'detection_mae': 83.8, 'detection_at_cap': 297, 'n': 602, 'command': 'race --name MOT20-03-every4 --seq MOT20-03 --title Stadium exit --speed 4 --heat-max 0.16 --out media/race-mot20-03.mp4 --shapes 16x9,4x3,4x5,9x16'}
+media/race-mot20-05.mp4 150 frames in
+media/race-mot20-05-4x3.mp4 150 frames in
+media/race-mot20-05-4x5.mp4 175 frames in
+media/race-mot20-05-9x16.mp4 175 frames in
+{'seq': 'MOT20-05', 'frames': [1601, 1849], 'step': 2, 'speed': 1, 'annotated': [203, 220], 'density_mae': 7.79, 'detection_mae': 175.2, 'detection_at_cap': 3, 'n': 125, 'command': 'race --name MOT20-05-1601 --seq MOT20-05 --title Square at night --speed 1 --out media/race-mot20-05.mp4 --shapes 16x9,4x3,4x5,9x16'}
+media/race-mot17-04.mp4 390 frames in
+media/race-mot17-04-4x3.mp4 390 frames in
+media/race-mot17-04-4x5.mp4 430 frames in
+media/race-mot17-04-9x16.mp4 430 frames in
+{'seq': 'MOT17-04', 'frames': [1, 1048], 'step': 3, 'speed': 2, 'annotated': [40, 52], 'density_mae': 9.27, 'detection_mae': 24.47, 'detection_at_cap': 0, 'n': 350, 'command': 'race --name MOT17-04-every3 --seq MOT17-04 --title Street at night --speed 2 --heat-max 0.12 --out media/race-mot17-04.mp4 --shapes 16x9,4x3,4x5,9x16'}
+media/explain-density.mp4 410 frames in
+media/explain-density-4x3.mp4 410 frames in
+media/explain-density-4x5.mp4 460 frames in
+media/explain-density-9x16.mp4 460 frames in
+{'seq': 'MOT20-05', 'frame': 1601, 'map': [68, 120], 'total': 196.8, 'annotated': 207, 'head_cell': [81, 46], 'head_window': 5, 'head_sum': 1.13, 'nearest_other_head_cells': 7.8}
+media/scene-plaza.mp4 223 frames in
+media/scene-plaza-4x3.mp4 223 frames in
+media/scene-plaza-4x5.mp4 253 frames in
+media/scene-plaza-9x16.mp4 253 frames in
+{'video': 'pexels_37439460.mp4', 'every': 2, 'frames': 193, 'density': [178.8, 244.0, 211.7], 'yolox': [1, 23, 8.0], 'heat_max': 0.25, 'command': 'stock --video ~/Datasets/crowd-density/stock/pexels_37439460.mp4 --title Station plaza --subtitle Pexels stock clip, no annotations --cap --out media/scene-plaza.mp4 --shapes 16x9,4x3,4x5,9x16'}
+media/scene-crossing.mp4 232 frames in
+media/scene-crossing-4x3.mp4 232 frames in
+media/scene-crossing-4x5.mp4 262 frames in
+media/scene-crossing-9x16.mp4 262 frames in
+{'video': 'pexels_5544073.mp4', 'every': 2, 'frames': 202, 'density': [421.9, 720.2, 590.9], 'yolox': [0, 3, 0.1], 'heat_max': 0.7, 'command': 'stock --video ~/Datasets/crowd-density/stock/pexels_5544073.mp4 --title Road crossing --subtitle Pexels stock clip, no annotations --heat-max 0.7 --out media/scene-crossing.mp4 --shapes 16x9,4x3,4x5,9x16'}
+media/scene-platform.mp4 169 frames in
+media/scene-platform-4x3.mp4 169 frames in
+media/scene-platform-4x5.mp4 194 frames in
+media/scene-platform-9x16.mp4 194 frames in
+{'video': 'pexels_39649035.mp4', 'every': 2, 'frames': 144, 'density': [25.4, 41.1, 35.0], 'yolox': [10, 20, 13.8], 'heat_max': 0.25, 'command': 'stock --video ~/Datasets/crowd-density/stock/pexels_39649035.mp4 --title Train door, eye level --subtitle A hard case: Pexels stock clip, no annotations --out media/scene-platform.mp4 --shapes 16x9,4x3,4x5,9x16'}

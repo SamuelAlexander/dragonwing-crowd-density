@@ -1,0 +1,9 @@
+date,label,model,backend,perf_mode,threads,governor,runs,mean_ms,p50_ms,p90_ms,fps,prep_ms
+2026-12-10T06:03:02+00:00,,dmcount_qnrf_960x544_float.tflite,htp,default,,performance,50,143.87,144.13,144.30,7.0,1503
+2026-12-10T06:03:09+00:00,,dmcount_qnrf_960x544_float.tflite,htp,1,,performance,50,102.42,102.46,102.88,9.8,1478
+2026-12-10T06:03:12+00:00,,dmcount_qnrf_960x544_w8a8.tflite,htp,default,,performance,50,21.34,21.19,21.97,46.9,1615
+2026-12-10T06:03:15+00:00,,dmcount_qnrf_960x544_w8a8.tflite,htp,1,,performance,50,15.52,15.52,15.64,64.4,1611
+2026-12-10T06:03:18+00:00,,dmcount_qnrf_960x544_w8a8_qio.tflite,htp,default,,performance,50,19.95,19.88,20.67,50.1,1630
+2026-12-10T06:03:20+00:00,,dmcount_qnrf_960x544_w8a8_qio.tflite,htp,1,,performance,50,14.60,14.34,15.11,68.5,1643
+2026-12-10T06:05:25+00:00,,dmcount_qnrf_960x544_float.tflite,cpu,,8,performance,50,2263.66,2180.10,2567.79,0.4,2135
+2026-12-10T06:05:52+00:00,,dmcount_qnrf_960x544_w8a8.tflite,cpu,,8,performance,50,482.39,477.11,510.32,2.1,659

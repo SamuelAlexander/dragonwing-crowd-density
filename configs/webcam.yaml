@@ -1,0 +1,13 @@
+# A starting point for your own camera (Step 9): one zone over the whole view.
+# Grab a frame, then redraw the zones for your floor in head space (Step 6).
+name: webcam
+title: Webcam
+camera: USB webcam
+smooth_s: 1.0
+heat_max: 0.25          # people per map cell (8x8 input px) drawn at full color
+zones:
+  - name: view
+    label: Whole view
+    polygon: [[0.0, 0.0], [1.0, 0.0], [1.0, 1.0], [0.0, 1.0]]
+    limit: 5
+    hold_s: 3

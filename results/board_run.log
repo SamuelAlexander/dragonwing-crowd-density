@@ -1,0 +1,248 @@
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (217 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (524878 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (34930 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   1% [#                                                 ]   3% [##                                                ]   5% [###                                               ]   7% [####                                              ]   9% [#####                                             ]  11% [######                                            ]  13% [#######                                           ]  15% [########                                          ]  17% [#########                                         ]  19% [##########                                        ]  21% [###########                                       ]  23% [############                                      ]  25% [#############                                     ]  26% [##############                                    ]  28% [###############                                   ]  30% [################                                  ]  32% [#################                                 ]  34% [##################                                ]  36% [###################                               ]  38% [####################                              ]  40% [#####################                             ]  42% [######################                            ]  44% [#######################                           ]  46% [########################                          ]  48% [#########################                         ]  50% [##########################                        ]  53% [###########################                       ]  55% [############################                      ]  57% [#############################                     ]  59% [##############################                    ]  61% [###############################                   ]  63% [################################                  ]  65% [#################################                 ]  67% [##################################                ]  69% [###################################               ]  71% [####################################              ]  73% [#####################################             ]  75% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  80% [#########################################         ]  82% [##########################################        ]  84% [###########################################       ]  86% [############################################      ]  88% [#############################################     ]  90% [##############################################    ]  92% [###############################################   ]  94% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (175110 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (117011 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11738 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=113786880
+fill_bytes=180142080
+write_total_bytes=113805312
+read_total_bytes=240158720
+
+Completed stage: Finalizing Graph Sequence (25916 us)
+Starting stage: Completion
+Completed stage: Completion (533 us)
+{"model": "dmcount_qnrf_960x544_float.tflite", "backend": "htp", "frames": 50, "mean_abs_err_pct": 0.03, "max_abs_err_pct": 0.12, "mean_bias_pct": 0.02, "min_corr": 1.0, "mean_corr": 1.0, "pass": true}
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (207 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (303755 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19732 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [#################################                 ]  66% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  81% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (662940 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (47771 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6317 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=25739264
+fill_bytes=28442624
+write_total_bytes=25774080
+read_total_bytes=66265088
+
+Completed stage: Finalizing Graph Sequence (12243 us)
+Starting stage: Completion
+Completed stage: Completion (363 us)
+{"model": "dmcount_qnrf_960x544_w8a8.tflite", "backend": "htp", "frames": 50, "mean_abs_err_pct": 0.58, "max_abs_err_pct": 3.09, "mean_bias_pct": -0.21, "min_corr": 0.9913, "mean_corr": 0.9977, "pass": true}
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (209 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (305122 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19710 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [################################                  ]  65% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [#########################################         ]  82% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (698498 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (49025 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6238 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=27967488
+fill_bytes=30179328
+write_total_bytes=27975680
+read_total_bytes=63406080
+
+Completed stage: Finalizing Graph Sequence (15778 us)
+Starting stage: Completion
+Completed stage: Completion (343 us)
+{"model": "dmcount_qnrf_960x544_w8a8_qio.tflite", "backend": "htp", "frames": 50, "mean_abs_err_pct": 0.58, "max_abs_err_pct": 3.09, "mean_bias_pct": -0.21, "min_corr": 0.9913, "mean_corr": 0.9977, "pass": true}
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (227 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (524788 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (34688 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   1% [#                                                 ]   3% [##                                                ]   5% [###                                               ]   7% [####                                              ]   9% [#####                                             ]  11% [######                                            ]  13% [#######                                           ]  15% [########                                          ]  17% [#########                                         ]  19% [##########                                        ]  21% [###########                                       ]  23% [############                                      ]  25% [#############                                     ]  26% [##############                                    ]  28% [###############                                   ]  30% [################                                  ]  32% [#################                                 ]  34% [##################                                ]  36% [###################                               ]  38% [####################                              ]  40% [#####################                             ]  42% [######################                            ]  44% [#######################                           ]  46% [########################                          ]  48% [#########################                         ]  50% [##########################                        ]  53% [###########################                       ]  55% [############################                      ]  57% [#############################                     ]  59% [##############################                    ]  61% [###############################                   ]  63% [################################                  ]  65% [#################################                 ]  67% [##################################                ]  69% [###################################               ]  71% [####################################              ]  73% [#####################################             ]  75% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  80% [#########################################         ]  82% [##########################################        ]  84% [###########################################       ]  86% [############################################      ]  88% [#############################################     ]  90% [##############################################    ]  92% [###############################################   ]  94% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (176998 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (117131 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11647 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=113786880
+fill_bytes=180142080
+write_total_bytes=113805312
+read_total_bytes=240158720
+
+Completed stage: Finalizing Graph Sequence (25896 us)
+Starting stage: Completion
+Completed stage: Completion (512 us)
+date=2026-12-10T06:03:02+00:00 label= model=dmcount_qnrf_960x544_float.tflite backend=htp perf_mode=default threads= governor=performance runs=50 mean_ms=143.87 p50_ms=144.13 p90_ms=144.30 fps=7.0 prep_ms=1503
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (249 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (529966 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (34647 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   1% [#                                                 ]   3% [##                                                ]   5% [###                                               ]   7% [####                                              ]   9% [#####                                             ]  11% [######                                            ]  13% [#######                                           ]  15% [########                                          ]  17% [#########                                         ]  19% [##########                                        ]  21% [###########                                       ]  23% [############                                      ]  25% [#############                                     ]  26% [##############                                    ]  28% [###############                                   ]  30% [################                                  ]  32% [#################                                 ]  34% [##################                                ]  36% [###################                               ]  38% [####################                              ]  40% [#####################                             ]  42% [######################                            ]  44% [#######################                           ]  46% [########################                          ]  48% [#########################                         ]  50% [##########################                        ]  53% [###########################                       ]  55% [############################                      ]  57% [#############################                     ]  59% [##############################                    ]  61% [###############################                   ]  63% [################################                  ]  65% [#################################                 ]  67% [##################################                ]  69% [###################################               ]  71% [####################################              ]  73% [#####################################             ]  75% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  80% [#########################################         ]  82% [##########################################        ]  84% [###########################################       ]  86% [############################################      ]  88% [#############################################     ]  90% [##############################################    ]  92% [###############################################   ]  94% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (175725 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (117101 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11631 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=113786880
+fill_bytes=180142080
+write_total_bytes=113805312
+read_total_bytes=240158720
+
+Completed stage: Finalizing Graph Sequence (25921 us)
+Starting stage: Completion
+Completed stage: Completion (542 us)
+date=2026-12-10T06:03:09+00:00 label= model=dmcount_qnrf_960x544_float.tflite backend=htp perf_mode=1 threads= governor=performance runs=50 mean_ms=102.42 p50_ms=102.46 p90_ms=102.88 fps=9.8 prep_ms=1478
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (209 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (305402 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19254 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [#################################                 ]  66% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  81% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (661275 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (47623 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6265 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=25739264
+fill_bytes=28442624
+write_total_bytes=25774080
+read_total_bytes=66265088
+
+Completed stage: Finalizing Graph Sequence (12281 us)
+Starting stage: Completion
+Completed stage: Completion (345 us)
+date=2026-12-10T06:03:12+00:00 label= model=dmcount_qnrf_960x544_w8a8.tflite backend=htp perf_mode=default threads= governor=performance runs=50 mean_ms=21.34 p50_ms=21.19 p90_ms=21.97 fps=46.9 prep_ms=1615
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (210 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (307234 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19665 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [#################################                 ]  66% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  81% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (663079 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (48680 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6502 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=25739264
+fill_bytes=28442624
+write_total_bytes=25774080
+read_total_bytes=66265088
+
+Completed stage: Finalizing Graph Sequence (12394 us)
+Starting stage: Completion
+Completed stage: Completion (349 us)
+date=2026-12-10T06:03:15+00:00 label= model=dmcount_qnrf_960x544_w8a8.tflite backend=htp perf_mode=1 threads= governor=performance runs=50 mean_ms=15.52 p50_ms=15.52 p90_ms=15.64 fps=64.4 prep_ms=1611
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (215 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (294794 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19384 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [################################                  ]  65% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [#########################################         ]  82% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (696509 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (48103 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6147 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=27967488
+fill_bytes=30179328
+write_total_bytes=27975680
+read_total_bytes=63406080
+
+Completed stage: Finalizing Graph Sequence (15542 us)
+Starting stage: Completion
+Completed stage: Completion (369 us)
+date=2026-12-10T06:03:18+00:00 label= model=dmcount_qnrf_960x544_w8a8_qio.tflite backend=htp perf_mode=default threads= governor=performance runs=50 mean_ms=19.95 p50_ms=19.88 p90_ms=20.67 fps=50.1 prep_ms=1630
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (259 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (302864 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19572 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [################################                  ]  65% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [#########################################         ]  82% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (699836 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (47870 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6194 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=27967488
+fill_bytes=30179328
+write_total_bytes=27975680
+read_total_bytes=63406080
+
+Completed stage: Finalizing Graph Sequence (15676 us)
+Starting stage: Completion
+Completed stage: Completion (336 us)
+date=2026-12-10T06:03:20+00:00 label= model=dmcount_qnrf_960x544_w8a8_qio.tflite backend=htp perf_mode=1 threads= governor=performance runs=50 mean_ms=14.60 p50_ms=14.34 p90_ms=15.11 fps=68.5 prep_ms=1643
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+date=2026-12-10T06:05:25+00:00 label= model=dmcount_qnrf_960x544_float.tflite backend=cpu perf_mode= threads=8 governor=performance runs=50 mean_ms=2263.66 p50_ms=2180.10 p90_ms=2567.79 fps=0.4 prep_ms=2135
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+date=2026-12-10T06:05:52+00:00 label= model=dmcount_qnrf_960x544_w8a8.tflite backend=cpu perf_mode= threads=8 governor=performance runs=50 mean_ms=482.39 p50_ms=477.11 p90_ms=510.32 fps=2.1 prep_ms=659
+board_run: done

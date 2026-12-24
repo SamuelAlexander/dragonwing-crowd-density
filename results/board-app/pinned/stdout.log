@@ -1,0 +1,20 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 27 out of 27 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+0:00:01.786114369    76 0xffff20002490 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<v4l2h264dec0:sink> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+0:00:01.791926988    76 0xffff20003550 WARN                    v4l2 gstv4l2object.c:2472:gst_v4l2_object_get_streamparm:<v4l2h264dec0:src> VIDIOC_G_PARM failed
+0:00:01.792498854    76 0xffff20003550 WARN                    v4l2 gstv4l2object.c:3570:gst_v4l2_object_reset_compose_region:<v4l2h264dec0:src> Failed to set default compose rectangle with VIDIOC_S_SELECTION: Invalid argument
+0:00:01.792880028    76 0xffff20001c30 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<mlvideoconverter0> Unsupported format: NV12, falling back to RGB!
+0:00:01.867159691    76 0xffff20003550 WARN          v4l2bufferpool gstv4l2bufferpool.c:1386:gst_v4l2_buffer_pool_dqbuf:<v4l2h264dec0:pool0:src> Driver should never set v4l2_buffer.field to ANY
+{"t": 20.44, "zone": "walkway", "event": "surge_start", "count": 48.3, "limit": 55, "rise": 15.1, "scene": "mot20-02"}
+{"t": 27.12, "zone": "walkway", "event": "high_start", "count": 60.6, "limit": 55, "rise": 17.7, "scene": "mot20-02"}
+{"t": 57.8, "zone": "walkway", "event": "high_end", "count": 46.7, "limit": 55, "rise": 0.0, "scene": "mot20-02"}
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+{"frames": 1782, "wall_s": 254.33, "fps": 7.01, "backend": "imsdk", "model": "dmcount_qnrf_960x544_w8a8_qio.tflite", "every": 1, "video": true, "frame": "1920x1080", "governor": "performance"}
+Thu Dec 24 2026 03:20:59.109540: Initilized EGL display version: 1.5
+Thu Dec 24 2026 03:20:59.147517: WARNING: Non-GPU dev. Using default alignment of 128
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

@@ -1,0 +1,15 @@
+{
+  "stem": "dmcount_qnrf_960x544_float",
+  "precision": "float",
+  "layout": "NHWC input",
+  "input": [
+    1,
+    544,
+    960,
+    3
+  ],
+  "jobs": {
+    "onnx": "jp4739zvp",
+    "tflite": "jpv8772mg"
+  }
+}

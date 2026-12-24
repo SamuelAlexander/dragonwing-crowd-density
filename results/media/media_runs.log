@@ -1,0 +1,6 @@
+MOT20-03 torch model_qnrf.pth 960x544: 602 frames, gt 130.4 (vis25 115.6), count 114.2, MAE 16.5 (vis25 6.4), 124 ms median
+MOT20-03 yolox: 602 frames, gt 130.4 (vis25 115.6), count 46.6 (uncapped 48.8), MAE 83.8 (vis25 69.0)
+MOT20-05 torch model_qnrf.pth 960x544: 125 frames, gt 212.0 (vis25 173.3), count 206.6, MAE 7.8 (vis25 33.4), 129 ms median
+MOT20-05 yolox: 125 frames, gt 212.0 (vis25 173.3), count 36.8 (uncapped 36.9), MAE 175.2 (vis25 136.4)
+MOT16-04 torch model_qnrf.pth 960x544: 350 frames, gt 45.3 (vis25 37.9), count 36.0, MAE 9.3 (vis25 2.6), 121 ms median
+MOT16-04 yolox: 350 frames, gt 45.3 (vis25 37.9), count 20.8 (uncapped 20.8), MAE 24.5 (vis25 17.1)

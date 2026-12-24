@@ -1,0 +1,18 @@
+{
+  "seq": "MOT20-03",
+  "frames": [
+    1,
+    2405
+  ],
+  "step": 4,
+  "speed": 4,
+  "annotated": [
+    78,
+    199
+  ],
+  "density_mae": 16.5,
+  "detection_mae": 83.8,
+  "detection_at_cap": 297,
+  "n": 602,
+  "command": "race --name MOT20-03-every4 --seq MOT20-03 --title Stadium exit --speed 4 --heat-max 0.16 --out media/race-mot20-03.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

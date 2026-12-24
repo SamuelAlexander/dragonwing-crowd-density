@@ -1,0 +1,12 @@
+MOT20-01 torch model_qnrf.pth 960x544: 18 frames, gt 46.1 (vis25 30.1), count 52.1, MAE 5.9 (vis25 22.0), 440 ms median
+MOT20-01 yolox: 18 frames, gt 46.1 (vis25 30.1), count 19.8 (uncapped 19.8), MAE 26.3 (vis25 10.3)
+MOT20-02 torch model_qnrf.pth 960x544: 112 frames, gt 55.4 (vis25 33.6), count 57.0, MAE 4.1 (vis25 23.4), 316 ms median
+MOT20-02 yolox: 112 frames, gt 55.4 (vis25 33.6), count 22.2 (uncapped 22.2), MAE 33.2 (vis25 11.4)
+MOT20-03 torch model_qnrf.pth 960x544: 97 frames, gt 130.4 (vis25 115.5), count 113.8, MAE 16.9 (vis25 7.3), 267 ms median
+MOT20-03 yolox: 97 frames, gt 130.4 (vis25 115.5), count 46.8 (uncapped 49.2), MAE 83.6 (vis25 68.7)
+MOT20-05 torch model_qnrf.pth 960x544: 133 frames, gt 194.9 (vis25 159.2), count 188.3, MAE 9.4 (vis25 29.2), 254 ms median
+MOT20-05 yolox: 133 frames, gt 194.9 (vis25 159.2), count 37.1 (uncapped 37.2), MAE 157.8 (vis25 122.1)
+MOT16-04 torch model_qnrf.pth 960x544: 35 frames, gt 45.1 (vis25 37.8), count 36.1, MAE 9.0 (vis25 2.6), 434 ms median
+MOT16-04 yolox: 35 frames, gt 45.1 (vis25 37.8), count 20.7 (uncapped 20.7), MAE 24.4 (vis25 17.0)
+MOT20-02 torch model_qnrf.pth 960x544: 557 frames, gt 55.6 (vis25 33.5), count 56.7, MAE 4.1 (vis25 23.2), 246 ms median
+MOT20-02 yolox: 557 frames, gt 55.6 (vis25 33.5), count 22.3 (uncapped 22.3), MAE 33.3 (vis25 11.2)

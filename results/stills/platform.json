@@ -1,0 +1,10 @@
+{
+ "video": "pexels_39649035.mp4",
+ "t_s": 5.0,
+ "heat_max": 0.25,
+ "frame": "1920x1080",
+ "yolox": 12,
+ "density": 30.5,
+ "image": "images/compare-platform.jpg",
+ "command": "python scripts/render_visuals.py still --video <stock>/pexels_39649035.mp4 --t 5 --name platform --heat-max 0.25"
+}

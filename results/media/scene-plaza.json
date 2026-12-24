@@ -1,0 +1,17 @@
+{
+  "video": "pexels_37439460.mp4",
+  "every": 2,
+  "frames": 193,
+  "density": [
+    178.8,
+    244.0,
+    211.7
+  ],
+  "yolox": [
+    1,
+    23,
+    8.0
+  ],
+  "heat_max": 0.25,
+  "command": "stock --video ~/Datasets/crowd-density/stock/pexels_37439460.mp4 --title Station plaza --subtitle Pexels stock clip, no annotations --cap --out media/scene-plaza.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

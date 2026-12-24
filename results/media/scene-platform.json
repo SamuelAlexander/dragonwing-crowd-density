@@ -1,0 +1,17 @@
+{
+  "video": "pexels_39649035.mp4",
+  "every": 2,
+  "frames": 144,
+  "density": [
+    25.4,
+    41.1,
+    35.0
+  ],
+  "yolox": [
+    10,
+    20,
+    13.8
+  ],
+  "heat_max": 0.25,
+  "command": "stock --video ~/Datasets/crowd-density/stock/pexels_39649035.mp4 --title Train door, eye level --subtitle A hard case: Pexels stock clip, no annotations --out media/scene-platform.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

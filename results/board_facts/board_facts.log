@@ -1,0 +1,7 @@
+# scripts/board_facts.sh, 2026-12-10
+image artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:latest size=3.99GB
+sample models: 691M
+gst-inspect-1.0 qtimlpostprocess, property results:
+  results             : Number of results to display. Applicable only for some modules.
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 50 Default: 5 

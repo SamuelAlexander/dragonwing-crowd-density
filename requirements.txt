@@ -1,0 +1,14 @@
+# Computer side (macOS or Linux, Python 3.12): compiling, evaluation, checks and visuals.
+# The versions this guide ran with. PyTorch 2.16 no longer opens DM-Count's checkpoint (an older
+# file format) in its safe loading mode, so keep the pin.
+# The board side runs inside Qualcomm's QIM SDK 2.1 container and needs none of these.
+torch==2.15.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pyyaml==6.0.4
+ai-edge-litert==2.4.1
+matplotlib==3.11.2
+pillow==13.0.0
+pytest==9.2.0
+paho-mqtt==2.2.0
+qai-hub==0.53.0

@@ -1,0 +1,119 @@
+{
+ "truth": [
+  {
+   "t": 10.0,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 24.0,
+   "limit": 55,
+   "rise": 15.3
+  },
+  {
+   "t": 13.6,
+   "zone": "walkway",
+   "event": "surge_end",
+   "count": 26.1,
+   "limit": 55,
+   "rise": 14.8
+  },
+  {
+   "t": 28.2,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 38.0,
+   "limit": 55,
+   "rise": 15.4
+  },
+  {
+   "t": 31.2,
+   "zone": "walkway",
+   "event": "surge_end",
+   "count": 39.2,
+   "limit": 55,
+   "rise": 14.7
+  },
+  {
+   "t": 57.4,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 44.3,
+   "limit": 55,
+   "rise": 15.1
+  },
+  {
+   "t": 66.0,
+   "zone": "walkway",
+   "event": "high_start",
+   "count": 62.3,
+   "limit": 55,
+   "rise": 21.9
+  },
+  {
+   "t": 95.4,
+   "zone": "walkway",
+   "event": "high_end",
+   "count": 46.5,
+   "limit": 55,
+   "rise": 0.0
+  }
+ ],
+ "density": [
+  {
+   "t": 10.0,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 23.8,
+   "limit": 55,
+   "rise": 15.3
+  },
+  {
+   "t": 12.8,
+   "zone": "walkway",
+   "event": "surge_end",
+   "count": 24.7,
+   "limit": 55,
+   "rise": 13.7
+  },
+  {
+   "t": 28.6,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 37.5,
+   "limit": 55,
+   "rise": 15.1
+  },
+  {
+   "t": 32.2,
+   "zone": "walkway",
+   "event": "surge_end",
+   "count": 44.5,
+   "limit": 55,
+   "rise": 15.0
+  },
+  {
+   "t": 62.0,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 47.9,
+   "limit": 55,
+   "rise": 15.1
+  },
+  {
+   "t": 69.0,
+   "zone": "walkway",
+   "event": "high_start",
+   "count": 59.1,
+   "limit": 55,
+   "rise": 17.2
+  },
+  {
+   "t": 96.8,
+   "zone": "walkway",
+   "event": "high_end",
+   "count": 46.7,
+   "limit": 55,
+   "rise": 0.0
+  }
+ ],
+ "detection": []
+}

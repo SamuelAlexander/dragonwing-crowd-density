@@ -1,0 +1,9 @@
+# AI Hub status of the jobs behind the shipped builds, checked 2026-12-10T06:55:54+00:00
+dmcount_qnrf_960x544_float onnx jp4739zvp SUCCESS
+dmcount_qnrf_960x544_float tflite jpv8772mg SUCCESS
+dmcount_qnrf_960x544_w8a8 onnx j5wk41lj5 SUCCESS
+dmcount_qnrf_960x544_w8a8 tflite jp21eedm5 SUCCESS
+dmcount_qnrf_960x544_w8a8 quantize j57m97wv5 SUCCESS
+dmcount_qnrf_960x544_w8a8_qio onnx j5wk41lj5 SUCCESS
+dmcount_qnrf_960x544_w8a8_qio quantize j57m97wv5 SUCCESS
+dmcount_qnrf_960x544_w8a8_qio tflite jpylmmk45 SUCCESS

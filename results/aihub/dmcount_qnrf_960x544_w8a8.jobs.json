@@ -1,0 +1,16 @@
+{
+  "stem": "dmcount_qnrf_960x544_w8a8",
+  "precision": "w8a8",
+  "layout": "NHWC input",
+  "input": [
+    1,
+    544,
+    960,
+    3
+  ],
+  "jobs": {
+    "onnx": "j5wk41lj5",
+    "tflite": "jp21eedm5",
+    "quantize": "j57m97wv5"
+  }
+}

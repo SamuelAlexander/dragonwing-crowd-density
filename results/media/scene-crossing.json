@@ -1,0 +1,17 @@
+{
+  "video": "pexels_5544073.mp4",
+  "every": 2,
+  "frames": 202,
+  "density": [
+    421.9,
+    720.2,
+    590.9
+  ],
+  "yolox": [
+    0,
+    3,
+    0.1
+  ],
+  "heat_max": 0.7,
+  "command": "stock --video ~/Datasets/crowd-density/stock/pexels_5544073.mp4 --title Road crossing --subtitle Pexels stock clip, no annotations --heat-max 0.7 --out media/scene-crossing.mp4 --shapes 16x9,4x3,4x5,9x16"
+}

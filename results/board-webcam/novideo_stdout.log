@@ -1,0 +1,17 @@
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+INFO: Initialized TensorFlow Lite runtime.
+VERBOSE: Replacing 27 out of 27 node(s) with delegate (TfLiteQnnDelegate) node, yielding 1 partitions for the whole graph.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+0:00:01.895902503    85     0x177d6940 WARN                 v4l2src gstv4l2src.c:994:gst_v4l2src_query:<v4l2src0> Can't give latency since framerate isn't fixated !
+0:00:01.895939533    85     0x177d6940 WARN                 v4l2src gstv4l2src.c:994:gst_v4l2src_query:<v4l2src0> Can't give latency since framerate isn't fixated !
+0:00:01.967188029    85 0xffff3c0028c0 WARN         qtimlvconverter mlvconverter.c:1739:gst_ml_video_converter_translate_video_caps:<mlvideoconverter0> Unsupported format: NV12, falling back to RGB!
+0:00:02.017685419    85 0xffff3c001c30 WARN                    v4l2 gstv4l2object.c:5083:gst_v4l2_object_set_crop:<v4l2src0:src> VIDIOC_S_CROP failed
+0:00:02.022975016    85 0xffff3c001c30 WARN                    v4l2 gstv4l2object.c:3560:gst_v4l2_object_reset_compose_region:<v4l2src0:src> Failed to get default compose rectangle with VIDIOC_G_SELECTION: Invalid argument
+os_same_file_description couldn't determine if two DRM fds reference the same file description. (Operation not permitted)
+Let's just assume that file descriptors for the same file probablyshare the file description instead. This may cause problems whenthat isn't the case.
+{"frames": 600, "wall_s": 23.29, "fps": 25.76, "backend": "imsdk", "model": "dmcount_qnrf_960x544_w8a8_qio.tflite", "every": 1, "video": false, "frame": "1280x720", "governor": "schedutil"}
+Thu Dec 10 2026 07:51:49.859135: Initilized EGL display version: 1.5
+Thu Dec 10 2026 07:51:49.951458: WARNING: Non-GPU dev. Using default alignment of 128
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

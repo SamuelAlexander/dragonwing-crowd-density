@@ -1,0 +1,84 @@
+[1] compile -> ONNX
+[31m
+===WARNING===
+Submitting a compile job with a Torchscript model is deprecated and will be removed in a future release. Please use torch.export.export instead of torch.jit.trace (see https://docs.pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.export).
+===WARNING===
+[0m
+Scheduled compile job (jp4739zvp) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jp4739zvp/
+[2] quantize -> w8a8 with 33 frames
+Waiting for compile job (jp4739zvp) completion. Type Ctrl+C to stop waiting at any time.
+    ✅ SUCCESS                          
+Scheduled quantize job (j57m97wv5) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/j57m97wv5/
+Waiting for quantize job (j57m97wv5) completion. Type Ctrl+C to stop waiting at any time.
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .. 
+    ⏳ QUANTIZING_MODEL      █░ 1/2 ...
+    ⏳ QUANTIZING_MODEL      █░ 1/2    
+    ⏳ QUANTIZING_MODEL      █░ 1/2 .  
+    ✅ SUCCESS                          
+[3] compile -> TFLite
+Scheduled compile job (jp0w66z95) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jp0w66z95/
+Waiting for compile job (jp0w66z95) completion. Type Ctrl+C to stop waiting at any time.
+    ❌ FAILED               force_channel_last_output 'density' didn't match with model outputs. Note that --force_channel_last_output takes either the default names or the names from the --output_names option.            
+Traceback (most recent call last):
+  File "~/Projects/dragonwing-crowd-density/scripts/aihub_compile.py", line 131, in <module>
+    main()
+  File "~/Projects/dragonwing-crowd-density/scripts/aihub_compile.py", line 107, in main
+    path = Path(target.download(str(a.out / f"{stem}.tflite")))
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 1127, in download
+    download_file = self._owner._api_call(
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 3324, in _api_call
+    self._handle_api_exception(e, api_url, web_url)
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 3375, in _handle_api_exception
+    _raise_if_hub_user_error(e, web_url)
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 393, in _raise_if_hub_user_error
+    raise UserError(_get_exception_string(e)) from None
+qai_hub.client.UserError: Model file has not yet been uploaded.

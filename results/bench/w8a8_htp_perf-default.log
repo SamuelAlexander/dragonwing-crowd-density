@@ -1,0 +1,27 @@
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (209 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (305402 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (19254 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [############################                      ]  57% [###############################                   ]  63% [#################################                 ]  66% [##################################                ]  68% [######################################            ]  76% [#######################################           ]  78% [########################################          ]  81% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (661275 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (47623 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (6265 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=25739264
+fill_bytes=28442624
+write_total_bytes=25774080
+read_total_bytes=66265088
+
+Completed stage: Finalizing Graph Sequence (12281 us)
+Starting stage: Completion
+Completed stage: Completion (345 us)
+date=2026-12-10T06:03:12+00:00 label= model=dmcount_qnrf_960x544_w8a8.tflite backend=htp perf_mode=default threads= governor=performance runs=50 mean_ms=21.34 p50_ms=21.19 p90_ms=21.97 fps=46.9 prep_ms=1615
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

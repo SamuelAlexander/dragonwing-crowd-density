@@ -1,0 +1,12 @@
+{
+  "model": "dmcount_qnrf_960x544_w8a8_qio.tflite",
+  "backend": "cpu",
+  "frames": 50,
+  "mean_abs_err_pct": 0.59,
+  "max_abs_err_pct": 2.89,
+  "mean_bias_pct": -0.24,
+  "min_corr": 0.9921,
+  "mean_corr": 0.9977,
+  "pass": true,
+  "recorded": "2026-12-24"
+}

@@ -1,0 +1,35 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+/media/*
+!/media/brand.json
+# models are built by scripts/aihub_compile.py; large, never committed
+models/
+test-data/**/*.mp4
+results/eval/maps/
+results/eval/boxes/
+results/hero_frames/
+results/eval/maps/
+test-data/npu_check/
+results/*.mp4
+results/**/*.mp4
+# DM-Count code and checkpoints, cloned here by Step 1
+/DM-Count
+
+# unmarked masters and check sheets (thumbnail photo, safe-zone sheets); never published
+masters/

@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# ./verify: the project's pass/fail check, run before every handover.
+#   1. the surge rule's unit tests;
+#   2. the accuracy table regenerates byte for byte from the evaluation CSVs;
+#   3. the NPU check: every model's last on-board run (results/npu_vs_ref/*_htp.json)
+#      passed (count within 5 %, map correlation above 0.95). The board is often off or
+#      leased, so this reads the recorded results;
+#   4. the README lint and the numbers check;
+#   5. the brand check (strict: the project is on brand v4): every image and video carries the
+#      corner mark, and nothing breaks a rule check-brand can see.
+set -euo pipefail
+cd "$(dirname "$0")"
+PY=python3
+[ -x .venv/bin/python ] && PY=.venv/bin/python
+
+$PY -m pytest -q scripts/tests
+
+$PY scripts/summarize_eval.py > /dev/null
+git diff --quiet -- results/eval/summary.md || {
+  echo "results/eval/summary.md changed when regenerated: commit or investigate" >&2; exit 1; }
+
+fail=0
+for m in float w8a8 w8a8_qio; do
+  j=results/npu_vs_ref/${m}_htp.json
+  if [ ! -f "$j" ]; then echo "NPU check: no board run recorded for $m ($j)" >&2; fail=1; continue; fi
+  $PY - "$j" <<'EOF' || fail=1
+import json, sys
+p = sys.argv[1]
+r = json.load(open(p))
+print(f"NPU check {r['model']}: mean err {r['mean_abs_err_pct']} %, max {r['max_abs_err_pct']} %, "
+      f"min corr {r['min_corr']}, {'pass' if r['pass'] else 'FAIL'} (last board run, {p})")
+sys.exit(0 if r["pass"] else 1)
+EOF
+done
+[ "$fail" = 0 ] || { echo "verify: NPU check missing or failing" >&2; exit 1; }
+
+# The README lint and the numbers check are the author's studio tools; skipped where they aren't installed
+if [ ! -f README.md ]; then echo "verify: README.md missing" >&2; exit 1; fi
+if command -v check-prose >/dev/null; then $PY "$(command -v check-prose)" README.md; else echo "check-prose: not installed, skipped"; fi
+if command -v check-claims >/dev/null; then $PY "$(command -v check-claims)" . | tail -1; else echo "check-claims: not installed, skipped"; fi
+# Every image and video carries the corner mark (studio's check-brand; skipped where it isn't installed)
+CB=$(command -v check-brand || ls "$HOME/Projects/studio/bin/check-brand" 2>/dev/null || true)
+if [ -n "$CB" ]; then "$CB" --strict images media; else echo "check-brand: not installed, skipped"; fi
+echo "verify: ok"

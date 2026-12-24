@@ -1,0 +1,17 @@
+{
+  "seq": "MOT20-05",
+  "frame": 1601,
+  "map": [
+    68,
+    120
+  ],
+  "total": 196.8,
+  "annotated": 207,
+  "head_cell": [
+    81,
+    46
+  ],
+  "head_window": 5,
+  "head_sum": 1.13,
+  "nearest_other_head_cells": 7.8
+}

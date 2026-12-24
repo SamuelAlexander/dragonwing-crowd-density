@@ -1,0 +1,55 @@
+{
+ "truth": [
+  {
+   "t": 17.4,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 48.1,
+   "limit": 55,
+   "rise": 15.1
+  },
+  {
+   "t": 24.8,
+   "zone": "walkway",
+   "event": "high_start",
+   "count": 61.8,
+   "limit": 55,
+   "rise": 20.5
+  },
+  {
+   "t": 56.0,
+   "zone": "walkway",
+   "event": "high_end",
+   "count": 46.6,
+   "limit": 55,
+   "rise": 0.0
+  }
+ ],
+ "density": [
+  {
+   "t": 20.6,
+   "zone": "walkway",
+   "event": "surge_start",
+   "count": 49.1,
+   "limit": 55,
+   "rise": 15.0
+  },
+  {
+   "t": 26.8,
+   "zone": "walkway",
+   "event": "high_start",
+   "count": 59.8,
+   "limit": 55,
+   "rise": 18.2
+  },
+  {
+   "t": 58.0,
+   "zone": "walkway",
+   "event": "high_end",
+   "count": 46.6,
+   "limit": 55,
+   "rise": 0.0
+  }
+ ],
+ "detection": []
+}

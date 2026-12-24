@@ -1,0 +1,19 @@
+{
+ "seed": 11,
+ "note": "Brand v4 cards and covers for dragonwing-crowd-density: ~/Projects/studio/brand/tools/render.py media/brand.json from the repo root, before scripts/media_render.sh (the 4:5 and 9:16 clips end on the cards). Photos: scripts/brand_photos.py. Only this file of media/ is in git.",
+ "assets": [
+  {"kind": "title", "size": [1080, 1350], "out": "media/cards/end-4x5.png",
+   "title": "Count the people a detector can't see", "sub": "A density map on the Qualcomm IQ-9075's NPU", "key": "can't see"},
+  {"kind": "title", "size": [1080, 1920], "out": "media/cards/end-9x16.png",
+   "title": "Count the people a detector can't see", "sub": "A density map on the Qualcomm IQ-9075's NPU", "key": "can't see"},
+  {"kind": "thumbnail", "out": "media/thumbnail.png",
+   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "photo": "scripts/brand_photos.py:thumb"},
+  {"kind": "social", "out": "media/social-preview.png",
+   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "photo": "scripts/brand_photos.py:thumb"},
+  {"kind": "hackster", "out": "media/hackster-cover.png",
+   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "photo": "scripts/brand_photos.py:thumb"}
+ ]
+}

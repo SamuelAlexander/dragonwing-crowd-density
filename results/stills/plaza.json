@@ -1,0 +1,10 @@
+{
+ "video": "pexels_37439460.mp4",
+ "t_s": 6.0,
+ "heat_max": 0.25,
+ "frame": "1920x1080",
+ "yolox": 10,
+ "density": 203.4,
+ "image": "images/compare-plaza.jpg",
+ "command": "python scripts/render_visuals.py still --video <stock>/pexels_37439460.mp4 --t 6 --name plaza --heat-max 0.25"
+}

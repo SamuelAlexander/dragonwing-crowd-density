@@ -1,0 +1,33 @@
+# MOT20-02: a station concourse filling as an event crowd arrives, then emptying.
+# The camera tilts by about 200 px in the clip's first 40 s, so the scene clip starts at
+# 40 s (frame 1001), after it settles (scripts/camera_motion.py).
+# Zones are drawn in head space: the density map puts each person's mass on their head.
+# Limits are ours, set for the demo: a real operator sets them from the floor area and
+# their own crowd plan. Coordinates are fractions of the frame (x right, y down).
+name: mot20-02
+title: Station concourse
+camera: MOT20-02
+smooth_s: 1.0
+heat_max: 0.12          # people per map cell (8x8 input px) drawn at full color
+zones:
+  - name: walkway
+    label: Walkway
+    # Top runs to the frame edge (nobody's head is up there); the divider is the right
+    # side of the info pillar, the emptiest column; the left edge takes in the ticket
+    # machines on purpose: from 40 s the strip in front of them (x < 0.14) holds 2.9 of
+    # the walkway's 52.8 heads a frame, nearly all walkers passing through, and only about
+    # 0.5 a frame stand at the machines. Too few for a zone and rule of their own; people
+    # queueing there stand on walkway floor.
+    polygon: [[0.26, 0.0], [0.66, 0.0], [0.66, 0.45], [0.72, 1.0], [0.0, 1.0], [0.0, 0.55], [0.07, 0.38], [0.14, 0.22], [0.26, 0.15]]
+    limit: 55
+    hold_s: 3
+    rise: 15
+    window_s: 10
+  - name: kiosks
+    label: Kiosk side
+    # Top edge at y 0.27, between the cafe staff behind the counter and the floor. Walkers
+    # in the kiosk lane count: from 40 s only 0.07 heads a frame of theirs sit above the
+    # edge (kiosk mean 9.0); at frame 1 they sat higher because the camera had not settled.
+    polygon: [[0.66, 0.27], [0.86, 0.27], [1.0, 0.34], [1.0, 1.0], [0.72, 1.0], [0.66, 0.45]]
+    limit: 25
+    hold_s: 3

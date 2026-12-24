@@ -1,0 +1,29 @@
+[1] compile -> ONNX
+[31m
+===WARNING===
+Submitting a compile job with a Torchscript model is deprecated and will be removed in a future release. Please use torch.export.export instead of torch.jit.trace (see https://docs.pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.export).
+===WARNING===
+[0m
+Scheduled compile job (j5wk41lj5) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/j5wk41lj5/
+[3] compile -> TFLite
+Waiting for compile job (j5wk41lj5) completion. Type Ctrl+C to stop waiting at any time.
+    ✅ SUCCESS                          
+Scheduled compile job (jpylm7y45) successfully. To see the status and results:
+    https://workbench.aihub.qualcomm.com/jobs/jpylm7y45/
+Waiting for compile job (jpylm7y45) completion. Type Ctrl+C to stop waiting at any time.
+    ❌ FAILED               force_channel_last_output 'density' didn't match with model outputs. Note that --force_channel_last_output takes either the default names or the names from the --output_names option.            
+Traceback (most recent call last):
+  File "~/Projects/dragonwing-crowd-density/scripts/aihub_compile.py", line 131, in <module>
+    main()
+  File "~/Projects/dragonwing-crowd-density/scripts/aihub_compile.py", line 107, in main
+    path = Path(target.download(str(a.out / f"{stem}.tflite")))
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 1127, in download
+    download_file = self._owner._api_call(
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 3324, in _api_call
+    self._handle_api_exception(e, api_url, web_url)
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 3375, in _handle_api_exception
+    _raise_if_hub_user_error(e, web_url)
+  File "~/qai-hub-env/lib/python3.10/site-packages/qai_hub/client.py", line 393, in _raise_if_hub_user_error
+    raise UserError(_get_exception_string(e)) from None
+qai_hub.client.UserError: Model file has not yet been uploaded.

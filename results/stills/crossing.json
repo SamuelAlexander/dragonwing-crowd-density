@@ -1,0 +1,10 @@
+{
+ "video": "pexels_5544073.mp4",
+ "t_s": 6.0,
+ "heat_max": 0.7,
+ "frame": "1920x1080",
+ "yolox": 0,
+ "density": 659.1,
+ "image": "images/compare-crossing.jpg",
+ "command": "python scripts/render_visuals.py still --video <stock>/pexels_5544073.mp4 --t 6 --name crossing --heat-max 0.7"
+}
