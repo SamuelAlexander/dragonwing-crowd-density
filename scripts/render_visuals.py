@@ -203,7 +203,7 @@ def scatter() -> Path:
         axis_name(ax, "People counted", "y")
     out = IMG / "counts-vs-truth.png"
     brand_chart(out, "Counted against annotated, frame by frame",
-                f"{len(gt)} frames from MOT17-04 and MOT20, one a second",
+                f"{len(gt)} frames from MOT17-04 and MOT20, sampled once a second",
                 ["DM-Count (QNRF), YOLOX w8a8 capped at 50 boxes", "MOT17 and MOT20, CC BY-NC-SA 3.0"], plot,
                 left=150, bottom_pad=120)
     print(out.relative_to(ROOT), f"frames {len(gt)}, MAE density {mae_den:.2f}, detection {mae_det:.2f}")

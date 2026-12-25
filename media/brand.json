@@ -7,13 +7,13 @@
   {"kind": "title", "size": [1080, 1920], "out": "media/cards/end-9x16.png",
    "title": "Count the people a detector can't see", "sub": "A density map on the Qualcomm IQ-9075's NPU", "key": "can't see"},
   {"kind": "thumbnail", "out": "media/thumbnail.png",
-   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "title": "Count the whole crowd", "sub": "A density map on the IQ-9075's NPU", "key": "whole crowd",
    "photo": "scripts/brand_photos.py:thumb"},
   {"kind": "social", "out": "media/social-preview.png",
-   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "title": "Count the whole crowd", "sub": "A density map on the IQ-9075's NPU", "key": "whole crowd",
    "photo": "scripts/brand_photos.py:thumb"},
   {"kind": "hackster", "out": "media/hackster-cover.png",
-   "title": "Count the whole crowd", "sub": "A density map on one NPU", "key": "whole crowd",
+   "title": "Count the whole crowd", "sub": "A density map on the IQ-9075's NPU", "key": "whole crowd",
    "photo": "scripts/brand_photos.py:thumb"}
  ]
 }

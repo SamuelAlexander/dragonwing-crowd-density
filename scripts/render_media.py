@@ -524,10 +524,10 @@ def explain_clip(sh: Shape, out: Path, a, seq, bgr, dmap, gt, head) -> None:
         dr.text((x, y), f"These {k * k} cells add up to", font=font("SemiBold", P(24)), fill=T.TEXT_2)
         dr.text((x, y + P(34)), f"{run:.2f} of a person", font=font("ExtraBold", P(40)), fill=T.TEXT)
 
-    body3 = ["Around one head, the cells", "add up to about one person."]
+    body3 = ["Around a head, the cells", "add up to about 1 person."]
     for i in range(110):
         shown = min(k * k, i * k * k // 70 + 1)
-        wr.add(mark(frame(heat, 3, "One head", body3, lambda dr, img: head_extra(dr, img, shown)), sh))
+        wr.add(mark(frame(heat, 3, "Zoom in on a head", body3, lambda dr, img: head_extra(dr, img, shown)), sh))
     rows = np.cumsum(dmap.sum(axis=1))
     body4 = ["Add every cell of the map.", "No boxes: the sum is the count."]
     n_sweep = 125

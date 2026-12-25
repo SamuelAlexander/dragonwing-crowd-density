@@ -372,7 +372,7 @@ dragonwing-crowd-density/
 │   ├── dmcount.py          DM-Count in PyTorch, with the normalization inside
 │   ├── aihub_compile.py    trace, compile and quantize with AI Hub
 │   ├── npu_vs_ref.py       a TFLite's maps against PyTorch's, frame by frame
-│   ├── bench.py            invoke timing, one row per run in results/bench_log.csv
+│   ├── bench.py            invoke timing, each run logged in results/bench_log.csv
 │   ├── board_run.sh        the NPU check and every timing, on the board
 │   ├── pinned_run.sh       the app's two speed runs, governor pinned or not, on the board
 │   ├── camera_motion.py    is the camera fixed? run it before drawing zones
