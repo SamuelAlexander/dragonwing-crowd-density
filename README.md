@@ -171,7 +171,7 @@ On my computer's CPU, the w8a8 build with 8-bit input and output was 0.58 % off 
 
 ## Step 3: run IMSDK on Ubuntu in Docker
 
-This guide uses Qualcomm's QIM SDK 2.1 container, `qimsdk-python:latest` as I pulled it on 2026-12-10; the tag moves with new releases. On the board:
+This guide uses Qualcomm's QIM SDK 2.1 container, `qimsdk-python:2.1.0`. I pulled it on 2026-12-10 as `latest`, a tag that has since moved to 2.2.0. On the board:
 
 1. Install Docker, the MQTT broker, git, and Python's `venv` for Step 4:
 
@@ -186,7 +186,7 @@ This guide uses Qualcomm's QIM SDK 2.1 container, `qimsdk-python:latest` as I pu
    sudo mkdir -p /etc/cdi /etc/docker/env
    sudo curl -fL --retry 5 --retry-delay 10 -o /etc/cdi/qimsdk.json "https://git.codelinaro.org/clo/le/sdk-tools/-/raw/fcc71f5f12791f77d8174cb5772eab6c785578d7/qimsdk-debian/cdi/qcs9075_ubuntu_desktop_qimsdk.json?inline=false"
    sudo curl -fL --retry 5 --retry-delay 10 -o /etc/docker/env/qimsdk.env "https://git.codelinaro.org/clo/le/sdk-tools/-/raw/fcc71f5f12791f77d8174cb5772eab6c785578d7/qimsdk-debian/env/qcs9075_ubuntu_desktop_qimsdk.env?inline=false"
-   sudo docker pull artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:latest
+   sudo docker pull artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0
    ```
 
 3. Clone this repository and start the container:

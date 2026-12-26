@@ -12,7 +12,7 @@
 set -euo pipefail
 
 NAME=${NAME:-qimsdk-crowd}
-IMAGE=artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:latest
+IMAGE=artifacts.codelinaro.org/iot-solutions-microservices/qimsdk-python:2.1.0
 PROJECT=${1:-$HOME/projects/dragonwing-crowd-density}
 
 DOCKER=(docker)
