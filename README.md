@@ -207,7 +207,7 @@ Copy `models/` and `test-data/npu_check/` from your computer into the repository
 ./scripts/board_run.sh
 ```
 
-It makes a Python environment with LiteRT on first use, runs Step 2's check on the NPU for each build through Qualcomm's QNN delegate, then pins the CPU governor to `performance` and times each build: on the NPU in the delegate's default mode and with `htp_performance_mode` set to 1, and float and w8a8 on 8 CPU threads. The delegate, `/usr/lib/libQnnTFLiteDelegate.so`, comes with the board's Ubuntu image. Each timing is 5 warm-up runs and 50 timed invokes, logged with the governor and mode to `results/bench_log.csv`. The governor goes back to `schedutil` at the end.
+It makes a Python environment with LiteRT on first use, runs Step 2's check on the NPU for each build through Qualcomm's QNN delegate, then pins the CPU governor to `performance` and times each build: on the NPU in the delegate's default mode and with `htp_performance_mode` set to 1, and float and w8a8 on 8 CPU threads. The delegate, `/usr/lib/libQnnTFLiteDelegate.so`, is in the package `qairt-libs`, which comes along when you install `libqnn1` from Qualcomm's package archive. Each timing is 5 warm-up runs and 50 timed invokes, logged with the governor and mode to `results/bench_log.csv`. The governor goes back to `schedutil` at the end.
 
 On my board every build passed (`results/npu_vs_ref/*_htp.json`). Float, which the NPU runs as 16-bit floats, was 0.03 % off PyTorch's count on average and its maps correlated at 1.00. Both w8a8 builds were 0.58 % off on average and 3.09 % at worst, with every map correlating at 0.991 or better: the same mean error as on my computer's CPU (worst frame 2.39 % there), well inside the 5 % mark. The timings are in Results.
 
